@@ -1,0 +1,2 @@
+#!/bin/sh
+exec python3 scripts/quy_trinh.py kiemtra "$1"

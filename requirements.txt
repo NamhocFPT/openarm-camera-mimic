@@ -1,0 +1,7 @@
+mujoco==4.2.0
+openarm-mujoco==3.1.0
+openarm-control==0.6.0
+openarm-dataset==0.4.0
+mediapipe==1.5.0
+pyrealsense2==2.59.2.11152
+pupil-apriltags==1.0.4.post11

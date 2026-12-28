@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/quy_trinh.py trangthai)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)"
+    ],
+    "ask": [
+      "Edit(/src/**)",
+      "Bash(git commit *)",
+      "Bash(mv *)"
+    ],
+    "deny": [
+      "Bash(python scripts/quy_trinh.py duyet *)",
+      "Bash(python scripts/quy_trinh.py tuchoi *)",
+      "Bash(python scripts/quy_trinh.py nghiemthu *)",
+      "Bash(python scripts/quy_trinh.py caidat *)",
+      "Bash(python3 scripts/quy_trinh.py duyet *)",
+      "Bash(python3 scripts/quy_trinh.py tuchoi *)",
+      "Bash(python3 scripts/quy_trinh.py nghiemthu *)",
+      "Bash(python3 scripts/quy_trinh.py caidat *)",
+      "Bash(*quy_trinh.py duyet*)",
+      "Bash(*quy_trinh.py tuchoi*)",
+      "Bash(*quy_trinh.py nghiemthu*)",
+      "Bash(*quy_trinh.py caidat*)",
+      "Bash(rm *)",
+      "Bash(git rm *)",
+      "Bash(git push *)",
+      "Bash(git push)",
+      "Bash(git merge *)",
+      "Bash(git rebase *)",
+      "Bash(git reset *)",
+      "Bash(git clean *)",
+      "Bash(git config *)",
+      "Bash(git commit *--no-verify*)",
+      "Bash(git commit -n *)",
+      "Edit(/docs/so_ghi/**)",
+      "Edit(/data/raw/**)",
+      "Edit(/AGENTS.md)",
+      "Edit(/CLAUDE.md)",
+      "Edit(/.claude/**)",
+      "Edit(/.githooks/**)",
+      "Edit(/scripts/quy_trinh.py)",
+      "Edit(/docs/mau/**)"
+    ]
+  }
+}

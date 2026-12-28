@@ -1,0 +1,8 @@
+.venv/
+models/
+data/
+*.bag
+*.mp4
+__pycache__/
+*.zip
+MUJOCO_LOG.TXT
